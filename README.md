@@ -1,7 +1,3 @@
-<!-- ============================================================ -->
-<!--                          HEADER                              -->
-<!-- ============================================================ -->
- 
 <div align="center">
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Marwan&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Always%20Learning&descSize=20&descAlignY=60" alt="header" />
@@ -12,7 +8,6 @@
  
 <br><br>
  
- 
 <a href="#-about-me"><img src="https://img.shields.io/badge/-ABOUT-2c5364?style=for-the-badge" alt="About" /></a>
 <a href="#%EF%B8%8F-tech-stack"><img src="https://img.shields.io/badge/-TECH%20STACK-2c5364?style=for-the-badge" alt="Tech Stack" /></a>
 <a href="#-projects"><img src="https://img.shields.io/badge/-PROJECTS-2c5364?style=for-the-badge" alt="Projects" /></a>
@@ -22,19 +17,11 @@
  
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=2&section=header" width="100%" alt="divider" />
  
-<!-- ============================================================ -->
-<!--                          ABOUT                               -->
-<!-- ============================================================ -->
- 
 ## 👨‍💻 About Me
  
 I'm Marwan, a full-stack developer who builds web applications from the database all the way to the interface. I enjoy turning ideas into clean, working software, writing readable code, and shipping things people can actually use.
  
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=2&section=header" width="100%" alt="divider" />
- 
-<!-- ============================================================ -->
-<!--                        TECH STACK                            -->
-<!-- ============================================================ -->
  
 ## 🛠️ Tech Stack
  
@@ -138,67 +125,15 @@ I'm Marwan, a full-stack developer who builds web applications from the database
  
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=2&section=header" width="100%" alt="divider" />
  
-<!-- ============================================================ -->
-<!--                          PROJECTS                            -->
-<!-- ============================================================ -->
- 
 ## 📌 Projects
  
 ### 1️⃣ Orbit
- 
-<!-- Optional: add a live repo card under the table once the Orbit repo exists:
-<a href="https://github.com/marwan645/Orbit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=marwan645&repo=Orbit&theme=tokyonight&hide_border=true" alt="Orbit" /></a>
--->
  
 | Project | Description | Links |
 |:---|:---|:---|
 | 🪐 **Orbit** | A project built to turn an idea into something real and useful, designed to be clean, simple, and easy to use. | [Repository](https://github.com/marwan645/Orbit) |
  
-<!--
-### 2️⃣ Project Two
- 
-| Project | Description | Links |
-|:---|:---|:---|
-| &nbsp; | &nbsp; | &nbsp; |
--->
- 
-<!--
-### 3️⃣ Project Three
- 
-| Project | Description | Links |
-|:---|:---|:---|
-| &nbsp; | &nbsp; | &nbsp; |
--->
- 
-<!--
-### 4️⃣ Project Four
- 
-| Project | Description | Links |
-|:---|:---|:---|
-| &nbsp; | &nbsp; | &nbsp; |
--->
- 
-<!--
-### 5️⃣ Project Five
- 
-| Project | Description | Links |
-|:---|:---|:---|
-| &nbsp; | &nbsp; | &nbsp; |
--->
- 
-<!--
-### 6️⃣ Project Six
- 
-| Project | Description | Links |
-|:---|:---|:---|
-| &nbsp; | &nbsp; | &nbsp; |
--->
- 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=2&section=header" width="100%" alt="divider" />
- 
-<!-- ============================================================ -->
-<!--                          CONTACT                             -->
-<!-- ============================================================ -->
  
 ## 📫 Connect With Me
  
@@ -206,11 +141,13 @@ I'm Marwan, a full-stack developer who builds web applications from the database
  
 <a href="https://github.com/marwan645"><img src="https://skillicons.dev/icons?i=github" width="52" height="52" alt="GitHub" /></a>
 &nbsp;&nbsp;
-<a href="[https://linkedin.com/in/YOUR-USERNAME](https://www.linkedin.com/in/marwan-ahmed-070499418)"><img src="https://skillicons.dev/icons?i=linkedin" width="52" height="52" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/marwan-ahmed-070499418"><img src="https://skillicons.dev/icons?i=linkedin" width="52" height="52" alt="LinkedIn" /></a>
  
 <br>
  
 <i>"First, solve the problem. Then, write the code."</i>
+ 
+<sub>© 2026 Marwan · All rights reserved</sub>
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" width="100%" />
  
