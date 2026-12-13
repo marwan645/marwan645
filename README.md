@@ -12,15 +12,10 @@
  
 <br><br>
  
-<img src="https://img.shields.io/badge/Open%20to-Collaboration-2ea44f?style=for-the-badge" alt="open to collaboration" />
- 
-<br><br>
- 
-<a href="#-about-me">About</a> &nbsp;•&nbsp;
-<a href="#%EF%B8%8F-tech-stack">Tech Stack</a> &nbsp;•&nbsp;
-<a href="#-projects">Projects</a> &nbsp;•&nbsp;
-<a href="#-github-stats">Stats</a> &nbsp;•&nbsp;
-<a href="#-connect-with-me">Contact</a>
+<a href="#-about-me"><img src="https://img.shields.io/badge/-ABOUT-2c5364?style=for-the-badge" alt="About" /></a>
+<a href="#%EF%B8%8F-tech-stack"><img src="https://img.shields.io/badge/-TECH%20STACK-2c5364?style=for-the-badge" alt="Tech Stack" /></a>
+<a href="#-projects"><img src="https://img.shields.io/badge/-PROJECTS-2c5364?style=for-the-badge" alt="Projects" /></a>
+<a href="#-connect-with-me"><img src="https://img.shields.io/badge/-CONTACT-2c5364?style=for-the-badge" alt="Contact" /></a>
  
 </div>
  
@@ -191,29 +186,6 @@ I'm Marwan, a full-stack developer who builds web applications from the database
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=2&section=header" width="100%" alt="divider" />
  
 <!-- ============================================================ -->
-<!--                        GITHUB STATS                          -->
-<!-- ============================================================ -->
- 
-## 📊 GitHub Stats
- 
-<div align="center">
- 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=marwan645&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide=stars" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marwan645&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
- 
-<br>
- 
-<img src="https://streak-stats.demolab.com/?user=marwan645&theme=tokyonight&hide_border=true" alt="GitHub streak" />
- 
-<br><br>
- 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=marwan645&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
- 
-</div>
- 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=2&section=header" width="100%" alt="divider" />
- 
-<!-- ============================================================ -->
 <!--                          CONTACT                             -->
 <!-- ============================================================ -->
  
@@ -223,7 +195,7 @@ I'm Marwan, a full-stack developer who builds web applications from the database
  
 <a href="https://github.com/marwan645"><img src="https://skillicons.dev/icons?i=github" width="52" height="52" alt="GitHub" /></a>
 &nbsp;&nbsp;
-<a href="https://linkedin.com/in/YOUR-USERNAME"><img src="https://skillicons.dev/icons?i=linkedin" width="52" height="52" alt="LinkedIn" /></a>
+<a href="[https://linkedin.com/in/YOUR-USERNAME](https://www.linkedin.com/in/marwan-ahmed-070499418)"><img src="https://skillicons.dev/icons?i=linkedin" width="52" height="52" alt="LinkedIn" /></a>
  
 <br>
  
