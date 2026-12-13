@@ -12,6 +12,7 @@
  
 <br><br>
  
+ 
 <a href="#-about-me"><img src="https://img.shields.io/badge/-ABOUT-2c5364?style=for-the-badge" alt="About" /></a>
 <a href="#%EF%B8%8F-tech-stack"><img src="https://img.shields.io/badge/-TECH%20STACK-2c5364?style=for-the-badge" alt="Tech Stack" /></a>
 <a href="#-projects"><img src="https://img.shields.io/badge/-PROJECTS-2c5364?style=for-the-badge" alt="Projects" /></a>
@@ -153,35 +154,45 @@ I'm Marwan, a full-stack developer who builds web applications from the database
 |:---|:---|:---|
 | 🪐 **Orbit** | A project built to turn an idea into something real and useful, designed to be clean, simple, and easy to use. | [Repository](https://github.com/marwan645/Orbit) |
  
+<!--
 ### 2️⃣ Project Two
  
 | Project | Description | Links |
 |:---|:---|:---|
 | &nbsp; | &nbsp; | &nbsp; |
+-->
  
+<!--
 ### 3️⃣ Project Three
  
 | Project | Description | Links |
 |:---|:---|:---|
 | &nbsp; | &nbsp; | &nbsp; |
+-->
  
+<!--
 ### 4️⃣ Project Four
  
 | Project | Description | Links |
 |:---|:---|:---|
 | &nbsp; | &nbsp; | &nbsp; |
+-->
  
+<!--
 ### 5️⃣ Project Five
  
 | Project | Description | Links |
 |:---|:---|:---|
 | &nbsp; | &nbsp; | &nbsp; |
+-->
  
+<!--
 ### 6️⃣ Project Six
  
 | Project | Description | Links |
 |:---|:---|:---|
 | &nbsp; | &nbsp; | &nbsp; |
+-->
  
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=2&section=header" width="100%" alt="divider" />
  
